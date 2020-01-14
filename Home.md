@@ -7,9 +7,9 @@ The initial concept will achieve these user stories:
 
 User Story: I can create recipes that have names and ingredients.
 
-User Story: I can see an index view where the names of all the recipes are visible. *done*
+User Story: I can see an index view where the names of all the recipes are visible. *Done*
 
-User Story: I can click into any of those recipes to view it. *done*
+User Story: I can click into any of those recipes to view it. *Done*
 
 User Story: I can edit these recipes.
 
